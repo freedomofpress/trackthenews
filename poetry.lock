@@ -588,14 +588,14 @@ htmlsoup = ["BeautifulSoup4"]
 
 [[package]]
 name = "lxml-html-clean"
-version = "0.4.6"
+version = "0.4.7"
 description = "HTML cleaner from lxml project"
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "lxml_html_clean-0.4.6-py3-none-any.whl", hash = "sha256:cc037270ba500a65e7235409dcddcae8ef37300f26dea826b61d917bf0236880"},
-    {file = "lxml_html_clean-0.4.6.tar.gz", hash = "sha256:ea9db067c3053854fd87f8d5a1cf01221dc893b54dbf6019c689052e05c64f22"},
+    {file = "lxml_html_clean-0.4.7-py3-none-any.whl", hash = "sha256:f93785f536c0a3fd595dabf9fc00aea2d1538ca7953227933576a3586f6f77e5"},
+    {file = "lxml_html_clean-0.4.7.tar.gz", hash = "sha256:840112c2c8a5698adf61adddc84dc978a882f4e0eb2e5639811559f9a96073e6"},
 ]
 
 [package.dependencies]
